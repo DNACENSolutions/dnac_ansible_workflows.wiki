@@ -13,4 +13,11 @@ Cisco Validated: Ensures compatibility and functionality with your Cisco devices
 * Pre-built playbooks for common Catalyst Center tasks, ready to use or customize.
 * Sample Inputs to be used as reference while designing the automation using ansible playbooks.
 * Guide to setup your development environment, designing automation using Catalyst Center Workflow Playbooks, organizing inventory, and inputs.
+* Guide to setup customized playbooks and creating variable files.
+* Parameter documentation for modules.
+# Benefits:
+* Save time and resources: Automate repetitive tasks for increased efficiency.
+* Reduce errors: Minimize manual interventions for improved accuracy.
+* Boost agility: Deploy and manage networks faster and more effectively.
+* Ensure compliance: Enforce consistent policies across your network infrastructure.
 
