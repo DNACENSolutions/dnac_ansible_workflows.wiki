@@ -21,3 +21,16 @@ Cisco Validated: Ensures compatibility and functionality with your Cisco devices
 * Boost agility: Deploy and manage networks faster and more effectively.
 * Ensure compliance: Enforce consistent policies across your network infrastructure.
 
+This Document Guide to manage following configuration on Cisco Catalyst Center network controller to helps automation retail enterprises: 
+
+# Network Design and Discovery Automation: 
+* 1. Design Sites, Area, Building, and Floors in Hierarchical order.
+* 1. Design Credentials create at Global and associate credentials to sites.
+* 1. Device discovery, discover devices, assign devices to site.
+* 1. Inventory Management, add devices to inventory, Update devices credential, assign devices to sites, delete devices from inventory.
+* 1. Plug and Play device onboard for switches, wireless controllers, access points.
+# Software Image Management (SWIM) and device software upgrade: 
+* 1. Upload device software images into Catalyst Center
+* 1. Golden Tag devices software images on sites.
+* 1. Distribute and Activate device software in the devices. 
+
