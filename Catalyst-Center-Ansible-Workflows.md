@@ -1,1 +1,16 @@
 Welcome to the Catalyst Center Ansible Workflows wiki!
+
+# What is this About?
+A pre-built set of Ansible roles and playbooks specifically tailored for Catalyst Center configuration and network deployment.
+Easy to use: Leverages the simplicity of Ansible with the power of Catalyst Center for efficient automation.
+Cisco Validated: Ensures compatibility and functionality with your Cisco devices and Catalyst Center environment.
+
+# What can you do achieve with it?
+* Automate network provisioning: Design, discover, and configure complex networks with ease. Update network configuration in Catalyst Center through controlled automation.
+* Manage Catalyst Center configurations: Simplify automation and ensure consistency across your sites.
+* Reduce errors: Eliminate manual tasks and minimize human error for improved accuracy.
+# What is included?
+* Pre-built playbooks for common Catalyst Center tasks, ready to use or customize.
+* Sample Inputs to be used as reference while designing the automation using ansible playbooks.
+* Guide to setup your development environment, designing automation using Catalyst Center Workflow Playbooks, organizing inventory, and inputs.
+
