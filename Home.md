@@ -1,7 +1,7 @@
-Welcome to the dnac_ansible_workflows wiki!
+Welcome to the Catalyst Center Cisco Validated Playbooks wiki!
 
 
-# [Ansible workflow modules support](https://github.com/DNACENSolutions/dnac_ansible_workflows/wiki/Ansible-workflow-modules-support)
+# [Ansible Cisco Validatd Playbooks support](https://github.com/DNACENSolutions/dnac_ansible_workflows/wiki/Ansible-workflow-modules-support)
 
 # [Catalyst Center Cisco Validated Playbooks](https://github.com/DNACENSolutions/dnac_ansible_workflows/wiki/Catalyst-Center-Ansible-Workflows)
 
