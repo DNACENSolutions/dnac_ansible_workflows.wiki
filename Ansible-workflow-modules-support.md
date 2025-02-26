@@ -3,7 +3,7 @@
 # Available Support Channels:
 
 ## GitHub Issues
- For Any issue observed in these playbooks or variable files, raise an Issue on :https://github.com/DNACENSolutions/dnac_ansible_workflows/issues
+ For Any issue observed in these playbooks or variable files, raise an Issue on :https://github.com/cisco-en-programmability/dnacenter-ansible/issues
 
 ### For Any Issue on workflow modules:
 * Visit the Catalyst Center Ansible repository: https://github.com/cisco-en-programmability/dnacenter-ansible/issues
